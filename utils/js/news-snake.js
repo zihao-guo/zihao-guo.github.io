@@ -58,6 +58,10 @@ document.addEventListener('DOMContentLoaded', function () {
          linkLabel: 'Nature Methods',
          linkUrl: 'https://www.nature.com/nmeth/',
       },
+      {
+         date: 'Dec 2026',
+         description: 'I’m excited to begin a new chapter in industry.',
+      },
    ];
 
    function formatNews(item) {
